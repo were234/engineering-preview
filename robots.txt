@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# HTML pages include noindex,nofollow. This is not access control.
